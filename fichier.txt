@@ -1,2 +1,3 @@
 "Hello git" 
 "nouvelle branche" 
+"Contenu sp‚cial de nouvelle-branche" 
